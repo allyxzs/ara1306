@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 436" role="img" aria-label="Heritage itinerary timeline">
+<rect width="920" height="436" fill="#08130c"/>
+<text x="36" y="44" font-family="monospace" font-size="24" font-weight="700" fill="#f2f7e8">ARA 1306 — Guided trail timeline</text>
+<text x="36" y="70" font-family="monospace" font-size="14" fill="#c9b48a">start 09:00 · total 157 of 180 min · visit 125 · transfer 32 · wait 0</text>
+<circle cx="52" cy="112" r="15" fill="#c9974f"/>
+<text x="52" y="117" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="#1a1206">1</text>
+<text x="78" y="117" font-family="monospace" font-size="14" fill="#e8f0dc">Bronze Gate</text>
+<rect x="230.0" y="102" width="87.5" height="20" rx="6" fill="#a8c256"/>
+<text x="325.5" y="117" font-family="monospace" font-size="13" fill="#c9b48a">09:00-09:25 · 25 min</text>
+<circle cx="52" cy="166" r="15" fill="#c9974f"/>
+<text x="52" y="171" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="#1a1206">2</text>
+<text x="78" y="171" font-family="monospace" font-size="14" fill="#e8f0dc">Market Hall</text>
+<rect x="317.5" y="156" width="28.0" height="20" rx="6" fill="#5b7a4a"/>
+<rect x="345.5" y="156" width="87.5" height="20" rx="6" fill="#a8c256"/>
+<text x="441.0" y="171" font-family="monospace" font-size="13" fill="#c9b48a">09:33-09:58 · 25 min</text>
+<circle cx="52" cy="220" r="15" fill="#c9974f"/>
+<text x="52" y="225" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="#1a1206">3</text>
+<text x="78" y="225" font-family="monospace" font-size="14" fill="#e8f0dc">Garden Court</text>
+<rect x="433.0" y="210" width="28.0" height="20" rx="6" fill="#5b7a4a"/>
+<rect x="461.0" y="210" width="70.0" height="20" rx="6" fill="#a8c256"/>
+<text x="539.0" y="225" font-family="monospace" font-size="13" fill="#c9b48a">10:06-10:26 · 20 min</text>
+<circle cx="52" cy="274" r="15" fill="#c9974f"/>
+<text x="52" y="279" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="#1a1206">4</text>
+<text x="78" y="279" font-family="monospace" font-size="14" fill="#e8f0dc">Tile Workshop</text>
+<rect x="531.0" y="264" width="28.0" height="20" rx="6" fill="#5b7a4a"/>
+<rect x="559.0" y="264" width="122.5" height="20" rx="6" fill="#a8c256"/>
+<text x="689.5" y="279" font-family="monospace" font-size="13" fill="#c9b48a">10:34-11:09 · 35 min</text>
+<circle cx="52" cy="328" r="15" fill="#c9974f"/>
+<text x="52" y="333" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="#1a1206">5</text>
+<text x="78" y="333" font-family="monospace" font-size="14" fill="#e8f0dc">Archive House</text>
+<rect x="681.5" y="318" width="28.0" height="20" rx="6" fill="#5b7a4a"/>
+<rect x="709.5" y="318" width="70.0" height="20" rx="6" fill="#a8c256"/>
+<text x="787.5" y="333" font-family="monospace" font-size="13" fill="#c9b48a">11:17-11:37 · 20 min</text>
+<line x1="860.0" y1="88" x2="860.0" y2="366" stroke="#e0b25f" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="790.0" y="414" font-family="monospace" font-size="13" fill="#e0b25f">budget 180 min</text>
+</svg>
